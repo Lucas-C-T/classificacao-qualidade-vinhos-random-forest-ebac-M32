@@ -1,7 +1,7 @@
 # Projeto de Classificação de Qualidade de Vinhos - EBAC
 
 ## 🎯 Objetivo
-Este projeto faz parte do curso de Data Science da EBAC e tem como objetivo prever a pontuação sensorial de qualidade de vinhos (variável `quality`, variando de 3 a 8) com base em suas características físico-químicas utilizando técnicas de Machine Learning e o algoritmo Random Forest para classificação multiclasse .
+Este projeto faz parte do curso de Data Science da EBAC e tem como objetivo prever a pontuação sensorial de qualidade de vinhos (variável `quality`) com base em suas características físico-químicas utilizando técnicas de Machine Learning e o algoritmo Random Forest para classificação multiclasse .
 
 ## 🛠️ Tecnologias Utilizadas
 - Python 3.9+ 
