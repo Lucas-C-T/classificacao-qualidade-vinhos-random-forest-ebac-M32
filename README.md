@@ -1,3 +1,36 @@
+<details>
+<summary>🇬🇧 English Version (click to expand)</summary>
+
+# Wine Quality Classification Project - EBAC
+
+## 🎯 Objective
+This project is part of EBAC's Data Science course and aims to predict the sensory quality score of wines (variable `quality`) based on their physicochemical characteristics, using Machine Learning techniques and the Random Forest algorithm for multiclass classification.
+
+## 🛠️ Technologies Used
+- Python 3.9+  
+- Pandas, NumPy  
+- Scikit-learn  
+- Imbalanced-learn (SMOTE)  
+- Matplotlib, Seaborn  
+
+## 📊 Methodology
+1. **Data Exploration:** Analysis of data types, missing values, and descriptive analysis of the distribution and imbalance of the target variable.  
+2. **Feature Selection:** Identification of variables with strong correlation (positive or negative) and creation of a subset focused on the most relevant attributes for the model (`alcohol`, `volatile acidity`, `sulphates`, `citric acid`, `total sulfur dioxide`, `density`).  
+3. **Class Imbalance Handling:** Application of **SMOTE** (Synthetic Minority Over-sampling Technique) to balance classes in the training set, improving the representation of rare wines in the model.  
+4. **Modeling:** Implementation and training of the **Random Forest** multiclass classifier.  
+5. **Hyperparameter Optimization:** Fine-tuning of the model using **RandomizedSearchCV** to find the best structural parameters for the trees.  
+6. **Validation and Results:** Detailed comparison between versions with and without SMOTE, evaluating Accuracy, Recall, Precision, and F1-Score per class through confusion matrices.  
+
+## 📈 Results and Conclusion
+- **Baseline Model (Without SMOTE):** Achieved an accuracy of 0.66 but showed strong bias toward majority classes (5 and 6), completely ignoring rare classes (3, 4, and 8).  
+- **Optimized Model (With SMOTE):** Although overall accuracy was slightly lower (0.61), it demonstrated a fundamental balance gain by predicting minority classes (e.g., class 4 achieved Recall of 0.30, and class 7 reached Recall of 0.60), reducing bias and generating a more robust model for real-world scenarios.  
+
+---
+*Project developed as part of EBAC's Data Science course.*
+</details>
+
+---
+
 # Projeto de Classificação de Qualidade de Vinhos - EBAC
 
 ## 🎯 Objetivo
